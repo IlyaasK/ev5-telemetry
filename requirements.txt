@@ -1,0 +1,25 @@
+# EV5 Telemetry - Python Dependencies
+# Install with: uv pip install -r requirements.txt
+
+# serial communication
+pyserial==3.5
+
+# influxdb client
+influxdb-client==1.38.0
+
+# can bus utilities (for testing)
+python-can==4.3.1
+
+# marple integration
+requests==2.31.0
+
+# data manipulation (for analysis scripts)
+pandas==2.1.4
+numpy==1.26.2
+
+# plotting (optional, for local analysis)
+matplotlib==3.8.2
+
+# development tools
+pytest==7.4.3
+black==23.12.1
